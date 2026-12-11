@@ -1,0 +1,3 @@
+# Python 3.12+ recommended
+neo4j>=6.0,<7.0
+matplotlib>=3.8,<4.0

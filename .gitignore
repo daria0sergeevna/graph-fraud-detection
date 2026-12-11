@@ -1,0 +1,30 @@
+# Python runtime / IDE
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Credentials
+.neo4j.local.json
+.neo4j.local.*.json
+!.neo4j.local.example.json
+
+# Generated research data and reports
+unified_results/
+structure_results/
+stream_results/
+output/
+external_data/
+data/private/
+data/raw/
+
+*.log
+.DS_Store
+Thumbs.db
